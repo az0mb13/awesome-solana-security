@@ -104,5 +104,6 @@
 2. How to Build & Deploy Smart Contracts on Solana - (https://www.leewayhertz.com/build-solana-smart-contracts/)
 3. learn-web3-dapp - (https://github.com/figment-networks/learn-web3-dapp)
 4. Learning Rust - (https://learning-rust.github.io/docs/a3.hello_world.html)
+5. Rugproof: Solana Security from Rust Basics to Real Exploits - (https://github.com/KhomDev/rugproof)
 
 ---
