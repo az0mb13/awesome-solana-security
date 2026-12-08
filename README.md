@@ -79,6 +79,7 @@
 8. [Pumpora](https://pumpora.net) — Telegram bot that scores pump.fun tokens across 10 on-chain signals (dev wallet history, bundled supply, freeze authority, liquidity lock). Returns a 0–100 risk score in 3 seconds.
 9. [TWZRD Agent Intel](https://intel.twzrd.xyz) - Solana-native MCP server for AI agent trust scoring and x402 receipt verification. Free preflight trust assessment + signed V5 receipts at https://intel.twzrd.xyz
 10. [n8n Solana Mint/Program Monitor](https://github.com/DeusAcc/n8n-solana-mint-monitor) - Free, MIT-licensed n8n workflow: watches an SPL mint or program ID via public RPC and alerts on Telegram on new transactions, no external DB, no wallet required
+11. [Scavenger Security Labs](https://api.leanupjs.org) - Remote MCP server (`https://api.leanupjs.org/mcp`) and x402 v2 Base USDC pay-per-call scanner for Solana SPL/Token-2022 rug-pull audits (mint/freeze authority, holder concentration, liquidity) and EVM bytecode/hook checks ([Docs](https://api.leanupjs.org/docs))
 
 ---
 
